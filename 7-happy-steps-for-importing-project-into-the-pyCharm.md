@@ -1,4 +1,3 @@
-## 7 happy steps for importing project into the pyCharm ##
 (Importing the project using the pyCharm)
 
 ### Step 1 ###
