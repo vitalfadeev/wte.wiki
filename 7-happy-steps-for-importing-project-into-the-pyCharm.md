@@ -6,12 +6,13 @@
 
 ### Step 2 ###
 (setup git)
-Download git: https://git-scm.com/downloads
 
 ![Step 2](https://github.com/vitalfadeev/wte/raw/master/wiki/2.png)
 
 ### Step 3 ###
 ![Step 3](https://github.com/vitalfadeev/wte/raw/master/wiki/3.png)
+
+Download git: https://git-scm.com/downloads
 
 ### Step 4 ###
 ![Step 4](https://github.com/vitalfadeev/wte/raw/master/wiki/4.png)
